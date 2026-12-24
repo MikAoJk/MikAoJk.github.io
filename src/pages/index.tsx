@@ -25,7 +25,7 @@ export default function Home() {
                     src="/1603092514073.jpeg"
                     alt="image of me"
                     width={300}
-                    height={37}
+                    height={300}
                     priority
                 />
             </div>
